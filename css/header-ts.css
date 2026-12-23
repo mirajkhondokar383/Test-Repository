@@ -1,0 +1,103 @@
+/* Header top section css */
+header .section-1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px 10px 10px;
+    background-color: white;
+}
+
+
+header .logo {
+    width: 40px;
+    height: auto;
+}
+
+header .left {
+    display: flex;
+    align-items: center;
+}
+
+header .left nav {
+    align-self: stretch;
+}
+
+header .left nav ul {
+    display: flex;
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    height: 100%;
+}
+
+header .left nav ul li {
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+}
+
+header .left nav ul li:hover {
+    background-color: var(--brand-color);
+    cursor: pointer;
+}
+
+header .left input {
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
+    padding: 5px 5px;
+
+}
+
+
+
+header .left .down-arrow {
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 7px solid #333;
+    display: inline-block;
+}
+
+header .right {
+    display: flex;
+    align-items: center;
+}
+
+header .right img {
+    width: 33px;
+    margin-right: 5px;
+}
+
+header .right .special-button {
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 0 10px 0 3px;
+    background-color: rgba(163, 207, 251, 0.35);
+    border-radius: 12px;
+    border: 1px solid #a3cffb;
+}
+
+header .right .special-button .title {
+    font-weight: bold;
+}
+
+header .right .special-button .tag {
+    position: absolute;
+    right: -8px;
+    top: -8px;
+    background-color: #ffc107;
+    border-radius: 10px;
+    padding: 6px 6px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+header .right .sign-in {
+    background-color: var(--brand-color);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 10px;
+    white-space: nowrap;
+    font-family: menu;
+    font-size: 14px;
+}

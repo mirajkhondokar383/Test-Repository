@@ -1,0 +1,7 @@
+header {
+    font-family: menu;
+    position: sticky;
+    top: 0;
+    padding-top: 15px;
+    background-color: white;
+}

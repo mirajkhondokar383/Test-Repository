@@ -4,20 +4,354 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>CSS Tutorial</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/header-ts.css">
+    <link rel="stylesheet" href="css/header-bs.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/aside.css">
+    <link rel="stylesheet" href="css/content.css">
+    <link rel="stylesheet" href="css/prism.css">
+    <link rel="stylesheet" href="css/prism-hack.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script src="https://kit.fontawesome.com/c94ca5a02d.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <p>I'm learning web development!</p>
-    </header>
+    <div class="container">
+        <header>
+            <div class="section-1">
+                <div class="left">
+                    <div class="logo">
+                        <img class="logo" src="images/w3-logo.jpg" alt="W3 schools logo">
+                    </div>
+                    <nav>
+                        <ul>
+                            <li>Tutorials
+                                <span class="down-arrow"></span>
 
-    <main>
-        <h2>About Me</h2>
-        <p>This is my first Git and GitHub project.</p>
-    </main>
+                            </li>
+                            <li>Reference <span class="down-arrow"></span></li>
+                            <li>Exercises <span class="down-arrow"></span></li>
+                            <li>Certificates <span class="down-arrow"></span></li>
+                        </ul>
+                    </nav>
+                    <input placeholder="Search..." type="text">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <circle cx="12" cy="5" r="2" />
+                        <circle cx="12" cy="12" r="2" />
+                        <circle cx="12" cy="19" r="2" />
+                    </svg>
+
+                </div>
+                <div class="right">
+                    <div class="special-button">
+                        <div class="cartoon">
+                            <img src="images/mascot-lynx.png" alt="" srcset="">
+                        </div>
+                        <div class="title-description">
+                            <div class="title">W3Schools app</div>
+                            <div class="description">Start the adventure</div>
+                        </div>
+                        <div class="tag">NEW</div>
+                    </div>
+                    <button class="sign-in">Sign In</button>
+                </div>
+            </div>
+            <div class="section-2">
+                <nav>
+                    <button onclick="scrollMenu(-200)" class='left'>
+                        &laquo;
+                    </button>
+                    <button onclick="scrollMenu(200)" class="right">&raquo;</button>
+
+                    <ul>
+                        <li><a href="">HTML</a></li>
+                        <li class="active"><a href="">CSS</a></li>
+                        <li><a href="">JAVASCRIPT</a></li>
+                        <li><a href="">SQL</a></li>
+                        <li><a href="">PYTHON</a></li>
+                        <li><a href="">JAVA</a></li>
+                        <li><a href="">C</a></li>
+                        <li><a href="">C++</a></li>
+                        <li><a href="">C#</a></li>
+                        <li><a href="">AWS</a></li>
+                        <li><a href="">HOW TO</a></li>
+                        <li><a href="">BOOTSTRAP</a></li>
+                        <li><a href="">REACT</a></li>
+                        <li><a href="">MYSQL</a></li>
+                        <li><a href="">JQUERY</a></li>
+                        <li><a href="">EXCEL</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <div class="content">
+                <aside class='sub-menu'>
+                    <strong>CSS Tutorial</strong>
+                    <ul>
+                        <li class='active'><a href="">CSS Home</a></li>
+                        <li><a href="">CSS Introduction</a></li>
+                        <li><a href="">CSS Syntax</a></li>
+                        <li><a href="">CSS Selector</a></li>
+                        <li><a href="">CSS How To</a></li>
+                        <li><a href="">CSS Introduction</a></li>
+                        <li><a href="">CSS Syntax</a></li>
+                        <li><a href="">CSS Selector</a></li>
+                        <li><a href="">CSS How To</a></li>
+                        <li><a href="">CSS Introduction</a></li>
+                        <li><a href="">CSS Syntax</a></li>
+                        <li><a href="">CSS Selector</a></li>
+                        <li><a href="">CSS How To</a></li>
+                        <li><a href="">CSS Introduction</a></li>
+                        <li><a href="">CSS Syntax</a></li>
+                        <li><a href="">CSS Selector</a></li>
+                        <li><a href="">CSS How To</a></li>
+                    </ul>
+                </aside>
+                <div class="main-content-column">
+                    <div class="top-section">
+                        <div>
+                            <h2>CSS Tutorials</h2>
+                        </div>
+                        <div class="bookmark">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="top-navigator">
+                        <div class="btn previous">
+                            <i class="fa-solid fa-angle-left"></i>
+                            <a href="">Home</a>
+                        </div>
+                        <div class="btn next">
+                            <a href="">Next</a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                    <section class="example">
+                        <div class="heading_and_shear">
+                            <div class="heading">
+                                <h2>
+                                    Example in each chapter
+                                </h2>
+                            </div>
+                            <div class="social_button">
+                                <div>
+                                    <span>SHARE</span>
+                                </div>
+                                <div>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </div>
+                                <div>
+                                    <i class="fa-brands fa-facebook"></i>
+                                </div>
+                                <div>
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </div>
+                                <div>
+                                    <i class="fa-solid fa-link-slash"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>This CSS tutorial contains over 700 CSS examples.</p>
+                        <p>With our online editor, you can edit the CSS, and click on a button to view the result.</p>
+                    </section>
+                    <section class="code">
+                        <h2>CSS Example</h2>
+                        <div class="code_holder">
+                            <pre>
+                                <code class="language-css">
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+                                </code>
+                            </pre>
+                        </div>
+                        <div class="try_button">
+                            <a href="">Try if Yourshelf</a>
+                        </div>
+                    </section>
+                </div>
+                <div>
+                    <div style="padding-top: 10px;" class="ad-section">
+                        <div class="ad-image">
+                            <img style="width: 100%; height: auto;" src="images/ad.jpg" alt="" srcset="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="mt">
+            <div class="footer-container">
+                <div class="footer_logo_and_menu mt">
+                    <div class="footer-logo">
+                        <img style="filter: grayscale(); width: 40px; height: auto;" src="images/w3-logo.jpg" alt="">
+                    </div>
+                    <div id='footer-menu-holder'>
+                        <ul id='footer_menu'>
+                            <li>
+                                <a href="">PLUS</a>
+                            </li>
+                            <li>
+                                <a href="">SPACES</a>
+
+                            </li>
+                            <li>
+                                <a href="">GET CERTIFIED</a>
+
+
+                            </li>
+
+                            <li>
+                                <a href="">FOR TRACHER</a>
+
+                            </li>
+                            <li>
+                                <a href="">PRACTICE</a>
+
+                            </li>
+                            <li>
+                                <a href="">CONTACT US</a>
+
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="link-lists">
+                    <div class="link_list_container">
+                        <div class="link-heading">
+                            <h5>Top tutorials</h5>
+                        </div>
+                        <div class="links mt">
+                            <ul>
+                                <li>
+                                    <a href="">HTML Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">CSS Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">JAVASCRIPT Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">How to Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">SQL Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">Python Tutorials</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="link_list_container">
+                        <div class="link-heading">
+                            <h5>Top tutorials</h5>
+                        </div>
+                        <div class="links mt">
+                            <ul>
+                                <li>
+                                    <a href="">HTML Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">CSS Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">JAVASCRIPT Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">How to Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">SQL Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">Python Tutorials</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="link_list_container">
+                        <div class="link-heading">
+                            <h5>Top tutorials</h5>
+                        </div>
+                        <div class="links mt">
+                            <ul>
+                                <li>
+                                    <a href="">HTML Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">CSS Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">JAVASCRIPT Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">How to Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">SQL Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">Python Tutorials</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="link_list_container">
+                        <div class="link-heading">
+                            <h5>Top tutorials</h5>
+                        </div>
+                        <div class="links mt">
+                            <ul>
+                                <li>
+                                    <a href="">HTML Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">CSS Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">JAVASCRIPT Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">How to Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">SQL Tutorials</a>
+                                </li>
+                                <li>
+                                    <a href="">Python Tutorials</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright text-center mt">
+                    Copyright 1999-2026 by W3Schools. All Rights Reserved. W3Schools is Powered by W3.CSS.
+                </div>
+            </div>
+
+        </footer>
+    </div>
+    <script src="js/menu.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/prism.js"></script>
+
 </body>
 
 </html>

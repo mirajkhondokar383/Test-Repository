@@ -1,0 +1,69 @@
+/* Header bottom section css */
+
+.section-2 nav {
+    background-color: #282a35;
+    white-space: nowrap;
+    position: relative;
+    overflow: auto;
+}
+
+
+
+.section-2 nav .right {
+    position: absolute;
+    right: 0
+}
+
+.section-2 nav button {
+    color: white;
+    height: 100%;
+    background-color: #282a35;
+    border: none;
+    font-size: 25px;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+.section-2 nav button:hover {
+    background-color: var(--brand-color);
+}
+
+.section-2 nav button.hidden {
+    display: none;
+}
+
+.section-2 nav .left {
+    position: absolute;
+    left: 0
+}
+
+.section-2 nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    text-decoration: none;
+    overflow: auto;
+}
+
+.section-2 nav ul::-webkit-scrollbar {
+    display: none;
+}
+
+.section-2 nav ul li {
+    margin: 0 0 0 0;
+    padding: 15px 15px;
+}
+
+.section-2 nav ul li.active {
+    background-color: #ebedee;
+}
+
+.section-2 nav ul li.active a {
+    color: black;
+}
+
+.section-2 nav ul li a {
+    text-decoration: none;
+    color: white;
+}

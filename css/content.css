@@ -1,0 +1,90 @@
+.main-content-column .top-section {
+    display: flex;
+    justify-content: space-between;
+    font-family: body;
+    padding-top: 20px;
+    align-items: center;
+    margin-bottom: var(--section-margin-bottom);
+}
+
+.main-content-column .top-section .fa-bookmark {
+    color: var(--brand-color);
+    font-size: 20px;
+}
+
+.main-content-column .top-navigator {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+
+}
+
+.main-content-column .top-navigator .btn {
+    padding: 10px 20px;
+    border: 1px solid black
+}
+
+.main-content-column .top-navigator .btn i {
+    width: 8px
+}
+
+.main-content-column .top-navigator .btn:hover {
+    background-color: grey;
+    cursor: pointer;
+}
+
+.main-content-column .top-navigator a {
+    text-decoration: none;
+    color: black;
+}
+
+.example .heading_and_shear {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.example .heading_and_shear .social_button {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.heading_and_shear .social_button div {
+    padding: 4px 5px;
+    cursor: pointer;
+}
+
+.heading_and_shear .social_button div:first-child {
+    cursor: auto;
+}
+
+.heading_and_shear .social_button div:not(:first-child):hover {
+    background-color: lightgrey;
+}
+
+section.code {
+    background-color: var(--grey-color);
+    padding: 15px 15px;
+}
+
+section.code .code_holder {
+    background-color: white;
+    border-left: 4px solid var(--brand-color);
+    padding: 10px 10px;
+    margin-bottom: 10px;
+}
+
+section.code .try_button {
+    padding: 10px 10px;
+    background-color: var(--brand-color);
+    cursor: pointer;
+    display: inline-block;
+    border-radius: 7px;
+}
+
+section.code .try_button a {
+    color: white;
+    text-decoration: none;
+}
