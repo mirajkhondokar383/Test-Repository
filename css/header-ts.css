@@ -10,6 +10,7 @@ header .section-1 {
 header .logo {
     width: 40px;
     height: auto;
+
 }
 
 header .left {
@@ -44,7 +45,11 @@ header .left input {
     border: 1px solid rgba(0, 0, 0, 0.25);
     border-radius: 25px;
     padding: 5px 5px;
+}
 
+header .left input:focus {
+    border: 2px solid var(--brand-color);
+    outline: none;
 }
 
 
@@ -62,7 +67,7 @@ header .right {
 }
 
 header .right img {
-    width: 33px;
+    width: 25px;
     margin-right: 5px;
 }
 
@@ -70,14 +75,19 @@ header .right .special-button {
     display: flex;
     align-items: center;
     position: relative;
-    padding: 0 10px 0 3px;
+    padding: 0 6px 0 3px;
     background-color: rgba(163, 207, 251, 0.35);
     border-radius: 12px;
     border: 1px solid #a3cffb;
+    cursor: pointer;
 }
 
 header .right .special-button .title {
     font-weight: bold;
+}
+
+header .right .special-button .description {
+    font-size: 12px;
 }
 
 header .right .special-button .tag {
@@ -86,18 +96,24 @@ header .right .special-button .tag {
     top: -8px;
     background-color: #ffc107;
     border-radius: 10px;
-    padding: 6px 6px;
+    padding: 2px 4px;
     font-weight: bold;
-    font-size: 10px;
+    font-size: 7px;
 }
 
 header .right .sign-in {
     background-color: var(--brand-color);
-    padding: 15px 20px;
+    padding: 8px 20px;
     border: none;
     border-radius: 10px;
     margin-left: 10px;
     white-space: nowrap;
     font-family: menu;
     font-size: 14px;
+    cursor: pointer;
+    color: white;
+}
+
+header .right .sign-in:hover {
+    background-color: var(--brand-color-hover);
 }

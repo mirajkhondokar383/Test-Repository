@@ -1,3 +1,14 @@
+#ad_and_content {
+    position: relative;
+    left: 200px;
+    display: grid;
+    grid-template-columns: 70fr 30fr;
+    gap: 20px;
+    max-width: calc(100% - 200px);
+    padding: 0 10px;
+    z-index: 98;
+}
+
 .main-content-column .top-section {
     display: flex;
     justify-content: space-between;
@@ -21,21 +32,36 @@
 
 .main-content-column .top-navigator .btn {
     padding: 10px 20px;
-    border: 1px solid black
+    border: 1px solid black;
+    border-radius: 6px;
 }
 
 .main-content-column .top-navigator .btn i {
     width: 8px
 }
 
-.main-content-column .top-navigator .btn:hover {
-    background-color: grey;
+.main-content-column .top-navigator .btn.previous:hover {
+    background-color: #ebedee;
     cursor: pointer;
+}
+
+.main-content-column .top-navigator .btn.next {
+    background-color: var(--brand-color);
+    border: none;
+    color: white;
+}
+
+.main-content-column .top-navigator .btn.next:hover {
+    background-color: var(--brand-color-hover);
 }
 
 .main-content-column .top-navigator a {
     text-decoration: none;
     color: black;
+}
+
+.main-content-column .top-navigator .next a {
+    color: white;
 }
 
 .example .heading_and_shear {

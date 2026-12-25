@@ -1,3 +1,7 @@
+/*
+Shows menu's left and right navigator button based on necessity.
+*/
+
 const menu = document.querySelector("header .section-2 nav ul")
 const leftBtn = document.querySelector("header .section-2 nav .left");
 const rightBtn = document.querySelector("header .section-2 nav .right");

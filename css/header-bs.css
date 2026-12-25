@@ -52,11 +52,15 @@
 
 .section-2 nav ul li {
     margin: 0 0 0 0;
-    padding: 15px 15px;
 }
 
 .section-2 nav ul li.active {
     background-color: #ebedee;
+}
+
+.section-2 nav ul li a:hover {
+    background-color: #ebedee;
+    color: black;
 }
 
 .section-2 nav ul li.active a {
@@ -66,4 +70,6 @@
 .section-2 nav ul li a {
     text-decoration: none;
     color: white;
+    display: block;
+    padding: 9px 15px;
 }

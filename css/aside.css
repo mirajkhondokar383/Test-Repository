@@ -1,3 +1,11 @@
+main aside {
+    position: fixed;
+    top: 200px;
+    width: 200px;
+    z-index: 90;
+    overflow-y: auto;
+}
+
 main .content .sub-menu {
     background-color: #ebedee;
     padding: 10px 0 15px 10px;
@@ -27,6 +35,10 @@ main .content ul li {
 
 main .content ul li.active {
     border-left: 2px solid #04AA6D;
+    background-color: #d5d9dd;
+}
+
+main .content ul li:hover {
     background-color: #d5d9dd;
 }
 

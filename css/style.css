@@ -1,5 +1,6 @@
 :root {
     --brand-color: #04AA6D;
+    --brand-color-hover: #059862;
     --grey-color: #ebedee;
     --h1-size: 42px;
     --h2-size: 25px;
@@ -50,7 +51,6 @@
 body {
     max-width: 1800px;
     margin-inline: auto;
-
     font-family: body;
     font-size: var(--body-size);
 }
